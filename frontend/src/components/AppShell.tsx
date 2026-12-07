@@ -78,10 +78,15 @@ export const AppShell: React.FC<AppShellProps> = ({
           </nav>
         </div>
 
-        <div className="pt-4 border-t border-outline-variant">
-          <span className="font-label text-label-md text-on-surface-variant">Fall Semester</span>
-        </div>
-      </aside>
+      <div className="pt-4 border-t border-outline-variant">
+  <span
+    dir="rtl"
+    lang="ar"
+    className="font-arabic text-[16px] leading-relaxed font-semibold text-on-surface block"
+  >
+  يعم صل على النبي 😘
+  </span>
+    </div>
 
       {/* Mobile Top Bar */}
       {isTutorScreen ? (
