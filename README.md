@@ -1,4 +1,4 @@
-# <img width="131" height="48" alt="image" src="https://github.com/user-attachments/assets/2b5f83ab-5e09-4113-bc01-047dbee3bcc0" /> ZatonaLM
+# <img width="131" height="48" alt="image" src="https://github.com/user-attachments/assets/2b5f83ab-5e09-4113-bc01-047dbee3bcc0" />
 
 Upload your lecture PDFs, ask an AI tutor questions about them, and generate
 practice exams — all running on your own computer.
