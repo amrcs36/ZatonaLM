@@ -4,6 +4,8 @@ Upload your lecture PDFs, ask an AI tutor questions about them, and generate
 practice exams — all running on your own computer.
 
 **Stack:** FastAPI + LangChain + ChromaDB + Gemini (backend) · React + Vite (frontend)
+---
+<img width="1492" height="765" alt="image" src="https://github.com/user-attachments/assets/faf3b246-6d1b-4271-b609-6eb367e4e411" />
 
 ---
 
